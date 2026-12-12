@@ -43,6 +43,13 @@ header {
 
 /* Thank you page */
 
+#thanks-icon {
+    display: block;
+    width: 150px;
+    height: auto;
+    margin: 1rem auto 0;
+}
+
 #thanks {
     max-width: 40rem;
     margin: 0 auto 2rem;
