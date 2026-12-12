@@ -44,9 +44,11 @@
             <div class="navbar-links">
 
                 <ul>
-                    <li> <a href="#bio">Bio</a> </li>
+                    <li><a href="#bio">Bio</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
                     <li><a href="#gallery">Gallery</a></li>
-                    <li><a href="#lit">Blog</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#video">Video</a></li>
                     <li><a href="#contact">Contact Me</a></li>
                 </ul>
 
@@ -113,7 +115,7 @@
 
             <img src="img/bust-shot-660w.png" alt="">
             <figcaption></figcaption>
-            
+
         </figure>
 
         <section id="hobbies">
@@ -187,27 +189,85 @@
         </section>
 
 
-        <article id="lit">
+        <article id="blog">
 
-            <!--Article section: excerpt from Alice in Wonderland-->
+            <!--Blog section-->
 
-            <h2>An Excerpt from Alice in Wonderland</h2>
+            <h2>My Blog</h2>
 
             <div>
 
-                <p>Alice opened the door and found that it led into a small passage, not much larger than a rat-hole:
-                    she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed
-                    to get out of that dark hall, and wander about among those beds of bright flowers and those cool
-                    fountains, but she could not even get her head through the doorway.</p>
+                <p class="article-title">
+                    All About CSS Animation!
+                </p>
 
-                <p>The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so
-                    suddenly that Alice had not a moment to think about stopping herself before she found herself
-                    falling down a very deep well. Either the well was very deep, or she fell very slowly, for she had
-                    plenty of time as she went down to look about her and to wonder what was going to happen next.</p>
+                <p>
+                    CSS animation can make a webpage feel more active and interesting without requiring complicated programming. 
+                    It can move an object across the screen, change its color, make it grow or shrink, 
+                    or slowly fade it in and out. According to MDN Web Docs, the @keyframes rule lets 
+                    a designer choose what an element should look like at different points in an 
+                    animation. Properties such as animation-duration and animation-iteration-count 
+                    can then control how long the effect lasts and how many times it repeats. 
+                    This makes it possible to create anything from a simple bouncing ball to a banner 
+                    that smoothly slides onto the page.
+                </p>
 
-                <p>So she was considering in her own mind (as well as she could, for the hot day made her feel very
-                    sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of
-                    getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.
+                <p>
+                    Animations can also help visitors understand what is happening on 
+                    a website. A loading spinner can show that something is being 
+                    processed, while a pulsing button can draw attention to an 
+                    important action. They can also make menus, pictures, and 
+                    messages appear more smoothly instead of suddenly popping onto 
+                    the screen. Google's web.dev guide recommends animating properties 
+                    such as transform and opacity because they usually produce 
+                    smoother results. These properties can be used to slide, rotate, 
+                    resize, or fade an element while keeping the animation looking 
+                    clean. Effects like these can make a website 
+                    feel more polished and responsive.
+                </p>
+
+                <p>
+                    Even though CSS animation offers many creative possibilities, 
+                    it is important not to overuse it. Too much movement can 
+                    distract visitors, and certain animations may cause discomfort 
+                    for people who are sensitive to motion. The World Wide Web 
+                    Consortium recommends giving users a way to reduce or turn off 
+                    movement that is not necessary. CSS provides the 
+                    prefers-reduced-motion setting for this purpose, allowing a 
+                    website to replace a large moving effect with something simpler. 
+                    CSS animation can make a webpage more engaging while still 
+                    keeping it comfortable and easy to use.
+                </p>
+
+                <p>
+                    Another useful part of CSS animation is the amount of control it gives a
+                    designer. The animation-delay property can decide when an effect begins,
+                    while animation-timing-function controls whether the movement feels steady,
+                    speeds up, or slows down. The animation-direction property can even make an
+                    effect play backward after it reaches the end. By adjusting these settings,
+                    the same basic animation can feel energetic, calm, playful, or professional.
+                    This allows web designers to match the movement of a webpage with its overall
+                    style and purpose.
+                </p>
+
+                <p>
+                    CSS animations can be used in many different types of websites, including
+                    online stores, portfolios, games, and school projects. A product image could
+                    gently enlarge when someone points at it, or an icon could move to confirm
+                    that a button was selected. Even a simple floating ball, like the demo below, can demonstrate how
+                    movement and a changing shadow work together to create the illusion of
+                    depth. These effects do not need to be large or dramatic to be effective, just 
+                    small and purposeful animations can make a website more enjoyable while
+                    helping visitors notice important information.
+                </p>
+
+                <div class="animation-demo" role="img">
+                    <div class="floating-ball"></div>
+                    <div class="ball-shadow"></div>
+                </div>
+
+                <p class="demo-caption">
+                    This example uses keyframes, transform, and opacity to make the ball float while its shadow changes size.
                 </p>
 
             </div>
@@ -287,7 +347,7 @@
                         </li>
                     </ul>
 
-                    <div data-class="h-captcha" data-captcha="true"></div>
+                    <div class="h-captcha" data-captcha="true"></div>
 
                     <button type="submit">Submit</button>
                 </fieldset>

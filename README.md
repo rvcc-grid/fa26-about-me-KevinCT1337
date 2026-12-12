@@ -25,7 +25,8 @@ This project I undertook ran throughout an entire semester, learning different c
 - **Header and footer:** I learned how to split my page into clear parts like a header, main content, and footer. I also learned how to style two different parts of the page with the same CSS rule so they match.
 - **Hobbies section:** I practiced making a bulleted list and centering it on the page with Flexbox.
 - **Photo gallery:** I learned how to add photos with captions and descriptions for people who can't see the images. I also made the gallery change layout for phones, tablets, and bigger screens.
-- **Excerpt section:** I learned how to make the first letter of a paragraph big and fancy with a Google Font, and how to split text into columns like a newspaper.
+- **Blog article:** I wrote my own blog article about CSS animation, researching it with three sources. I gave the article title its own font and kept the big fancy first letter for the start of the article, and split the text into columns on bigger screens.
+- **CSS animation:** I made a floating ball demo using `@keyframes`, where the ball bobs up and down while its shadow shrinks and fades. I used `transform` and `opacity` so it runs smoothly, and added a `prefers-reduced-motion` rule so the ball stops moving for people who are sensitive to motion.
 - **Video section:** I learned how to embed a YouTube video on my page and make it resize to fit different screen sizes.
 - **Contact form and thank you page:** I learned how to build a contact form that actually sends me messages, using different kinds of fields like text boxes, a dropdown, and radio buttons. After someone hits submit, they're sent to a thank you page that has a button to get back to my main page.
 
@@ -54,6 +55,28 @@ All written content, images, code, and design work in this project were created 
 - [Varela](https://fonts.google.com/specimen/Varela) - Google Fonts
 
 Each font remains the property of its respective designer and is used under the license provided on its Google Fonts page.
+
+### CSS Animation Blog Sources
+
+These are the three sources I used to research my blog article and build the floating ball animation.
+
+#### 1. MDN Web Docs: Using CSS Animations
+
+**Source:** [Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using)
+
+I used this page to learn how CSS animations actually work. It showed me how the `@keyframes` rule lets you set what something looks like at different points in an animation, and how properties like `animation-duration` and `animation-iteration-count` control how long it lasts and how many times it repeats.
+
+#### 2. web.dev: How to Create High-Performance CSS Animations
+
+**Source:** [How to create high-performance CSS animations](https://web.dev/articles/animations-guide)
+
+I used this guide to figure out how to make my animation run smoothly. It recommends sticking to `transform` and `opacity` when you can, so that's what I used in my demo to move the ball up and down and to shrink and fade its shadow.
+
+#### 3. World Wide Web Consortium: Animation from Interactions
+
+**Source:** [Animation from Interactions (Level AAA)](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions)
+
+I used this page for the accessibility part of my article. It explains that extra movement on a page can be distracting or even make some people feel sick, and that users should be able to turn off motion that isn't needed. Because of that, I added a `prefers-reduced-motion` rule so the ball stops moving for anyone who has reduced motion turned on.
 
 
 ## Copyright and License

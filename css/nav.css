@@ -44,8 +44,9 @@ main {
 }
 
 .logo img {
-    height:6vw;
-    width: 6vw;
+    width: 70px;
+    height: auto;
+    margin-right: 1rem;
 }
 
 .logo h1 {
@@ -100,7 +101,8 @@ such that no text wraps
 
     .navbar ul {
         display: flex;
-        justify-content: space-between;
+        flex-wrap: wrap;
+        justify-content: flex-end;
     }
 
 }
