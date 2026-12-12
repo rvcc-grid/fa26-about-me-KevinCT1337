@@ -34,10 +34,39 @@ header {
     width: 300px;
 }
 
+footer a:link,
+footer a:visited {
+    color: #B4CBF9;
+}
+
+footer a:hover {
+    color: white;
+}
+
 /* Bio section */
 
 #bio {
     text-align: center;
+}
+
+
+/* Bust shot image */
+
+#bust-shot {
+    text-align: center;
+    margin: 1.5rem auto;
+}
+
+#bust-shot img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 6px solid #334368;
+}
+
+#bust-shot figcaption {
+    font-style: italic;
+    margin-top: 0.5rem;
 }
 
 
