@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="img/kct-logo-400w.png" alt="Blue swirl logo with the letters K, C and T" width="150">
+</p>
+
 # About Me Website
 
 A personal website created by me, **Kevin Cox**.
@@ -16,6 +20,7 @@ This project I undertook ran throughout an entire semester, learning different c
 
 ### Skills I Practiced
 
+- **Logo and favicon:** I designed my own logo with my initials and added it to the navigation bar and the thank you page, using CSS to keep it the same size on every screen. I also turned it into a favicon, so my logo shows up as the little icon in the browser tab.
 - **Navigation bar:** I learned how to make a menu bar with links that jump down to each part of the page. I also learned how to make it change layout depending on screen size, and added a hover effect to the links.
 - **Header and footer:** I learned how to split my page into clear parts like a header, main content, and footer. I also learned how to style two different parts of the page with the same CSS rule so they match.
 - **Hobbies section:** I practiced making a bulleted list and centering it on the page with Flexbox.
@@ -44,7 +49,7 @@ My site uses a blue color scheme, with a dark charcoal navigation bar on the mai
 All written content, images, code, and design work in this project were created by me, except for the following content listed below:
 
 - **Avatar image:** Created with the [Avataaars Generator](https://getavataaars.com/), developed by Fang-Pen Lin using original avatar artwork designed by Pablo Stanley.
-- [Humming](https://fonts.google.com/specimen/Humming) - Google Fonts
+- [Huninn](https://fonts.google.com/specimen/Huninn) - Google Fonts
 - [MonteCarlo](https://fonts.google.com/specimen/MonteCarlo) - Google Fonts
 - [Varela](https://fonts.google.com/specimen/Varela) - Google Fonts
 
