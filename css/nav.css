@@ -1,22 +1,11 @@
-/* make scrolling smooth */
-
 html {
     scroll-behavior: smooth;
 }
 
-/* 
- get rid of padding & sizing on body so
- header is at top
-*/
-
 body {
-    box-sizing: border-box;
     padding: 0;
     margin: 0;
 }
-
-/* add some padding back to rest of page */
-
 
 main {
     padding: 2vw;
@@ -25,84 +14,152 @@ main {
 
 /* navbar */
 
-.navbar {
-    background-color: #333;
-    color: whitesmoke;
+.nav {
+    position: relative;
+    background-color: #334368;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+}
+
+/* hide the checkbox */
+
+.nav_checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* menu button in the top right corner, lined up with the logo */
+
+.nav_toggle {
+    position: absolute;
+    top: calc(0.75rem + 30px);
+    right: 1rem;
+    transform: translateY(-50%);
+    cursor: pointer;
+    line-height: 0;
+}
+
+.nav_toggle svg {
+    width: 2rem;
+    height: 2rem;
+    fill: whitesmoke;
+}
+
+/* show the bars icon when closed and the X when open */
+
+.nav_toggle .close {
+    display: none;
+}
+
+.nav_checkbox:checked + .nav_toggle .menu {
+    display: none;
+}
+
+.nav_checkbox:checked + .nav_toggle .close {
+    display: block;
+}
+
+.nav_checkbox:focus-visible + .nav_toggle {
+    outline: 2px solid whitesmoke;
+    outline-offset: 4px;
+}
+
+/* navigation list shows only the logo until the menu is opened */
+
+.nav_menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
     display: flex;
     flex-direction: column;
-    font-size: 2rem;
-    margin-bottom: 1rem;
-    padding: 1rem;
+    align-items: center;
 }
 
-/* logo */
+.nav_menu li {
+    display: none;
+}
 
-.logo {
+.nav_menu li:first-child {
+    display: block;
+    align-self: flex-start;
+}
+
+.nav_checkbox:checked ~ .nav_menu li {
+    display: block;
+}
+
+/* logo and page title side by side */
+
+.nav_menu .nav_logo {
     display: flex;
     align-items: center;
-
+    gap: 0.75rem;
 }
 
-.logo img {
-    width: 70px;
-    height: auto;
-    margin-right: 1rem;
-}
-
-.logo h1 {
-    font-size: 1.2em;
-}
-
-/* navigation list */
-
-
-.navbar-links li {
-    list-style: none;
+.nav_menu img {
     display: block;
-    padding: 0.5em 0;
+    width: 60px;
+    height: auto;
 }
 
-/*  
- style all a tags in header 
- and then on hover
-*/
+.nav_logo h1 {
+    font-size: 1.75rem;
+    letter-spacing: 1px;
+    margin: 0;
+}
 
-.navbar-links a {
+/* style the text links and then on hover */
+
+.nav_menu a {
     color: whitesmoke;
-    background-color: #333;
     font-size: 1.5rem;
-    padding: 1rem 1.25rem;
     letter-spacing: 2px;
     text-decoration: none;
     display: inline-block;
+    padding: 0.75rem 1.25rem;
 }
 
+.nav_menu li:first-child a {
+    padding: 0;
+}
 
-.navbar-links a:hover,
-.navbar-links a:focus {
-    filter: invert(1);
+.nav_menu li:not(:first-child) a:hover,
+.nav_menu li:not(:first-child) a:focus {
+    background-color: whitesmoke;
+    color: #334368;
     border-radius: 10px;
     outline: none;
 }
 
 
-/* 
-media query for non-mobile nav bar
-min-width set to width of nav elements 
-such that no text wraps 
-*/
-
 @media screen and (min-width: 60rem) {
 
-    .navbar {
-        flex-direction: row;
-        justify-content: space-between;
+    .nav_toggle {
+        display: none;
     }
 
-    .navbar ul {
-        display: flex;
+    .nav_menu {
+        flex-direction: row;
         flex-wrap: wrap;
         justify-content: flex-end;
+    }
+
+    .nav_menu li {
+        display: block;
+    }
+
+    .nav_menu li:first-child {
+        margin-right: auto;
+    }
+
+    .nav_logo h1 {
+        font-size: 2.25rem;
+    }
+
+    .nav_menu a {
+        font-size: 1.25rem;
+        padding: 0.75rem 1rem;
     }
 
 }
